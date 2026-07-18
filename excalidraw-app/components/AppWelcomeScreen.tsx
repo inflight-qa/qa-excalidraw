@@ -40,6 +40,8 @@ export const AppWelcomeScreen: React.FC<{
         {t("welcomeScreen.app.center_heading_line2")}
         <br />
         {t("welcomeScreen.app.center_heading_line3")}
+        <br />
+        {"QA preview-engine test build"}
       </>
     );
   }
